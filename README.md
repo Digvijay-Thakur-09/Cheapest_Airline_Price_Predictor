@@ -61,12 +61,13 @@ Make sure you have all required libraries installed:
 Before running the app, you must train the model and generate the pipeline files.
 Ensure airlines_flights_data.csv is in your project directory.
 
+STEP 1# ------>
 
 python train_model.py
-Launch the Web App
+
 Once the .pkl files are generated, start the Streamlit server:
 
-
+step 2# ------->
 streamlit run app.py
 
 pip install streamlit pandas numpy scikit-learn plotly joblib
